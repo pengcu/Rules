@@ -997,6 +997,7 @@ edx-cdn.org
 eesti.ee
 eevpn.com
 efksoft.com
+ehgt.org
 eic-av.com
 eireinikotaerukai.com
 eksisozluk.com
@@ -1960,6 +1961,7 @@ itch.io
 itemfix.com
 itiger.com
 itigerup.com
+itsacg.com
 itshidden.com
 iuhrdf.org
 ivacy.com
@@ -2353,6 +2355,7 @@ mmaaxx.com
 mobatek.net
 mobile01.com
 mobileways.de
+mobilism.org
 mod.io
 modernchinastudies.org
 moeerolibrary.com
@@ -2500,6 +2503,7 @@ nfsc.press
 nfscofficial.com
 nftstorage.link
 nga.mil
+nhentai.com
 nhentai.net
 nic.cz.cc
 nic.gov
